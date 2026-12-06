@@ -1,0 +1,16 @@
+# private workspace (prefer a separate folder outside the repository)
+/local/
+/private/
+/projects/
+/profiles/
+/data/
+/logs/
+/outputs/
+/assets/private/
+.env
+.env.*
+*.pem
+*.key
+*.zip
+.DS_Store
+__pycache__/
