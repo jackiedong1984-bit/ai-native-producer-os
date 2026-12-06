@@ -3,16 +3,16 @@
 # 颜良文丑｜AI Native Producer OS
 **让AI承担生产，让人类掌握判断。**
 
-`Community v1.2.0` · `MIT` · `Agent Skill / Markdown` · [English](README.en.md)
+`Community v1.2.1` · `MIT` · `Agent Skill / Markdown` · [English](README.en.md)
 
 **发起人及方法论设计：颜良文丑（Jackie）**｜资深影视制片人、AIGC创作者与讲师。
 
 人的生产能力扩张了，但人的生理认知带宽并未同步扩张。颜良文丑将AI视为创作与制片办公室，将目标、方向、最终验收、终止接管保留给人类，执行权在授权内下放。它学习你的创作习惯，而不是要求你复制发起人的风格。
 
 ## 五分钟开始
-1. 保持本目录名 `yanliangwenchou`，按支持 Agent Skills 的宿主的安装流程导入；或者在普通对话上传 `SKILL.md` 与当前任务所需参考文件。
+1. 克隆仓库后，将 Skill 根目录以 `yanliangwenchou` 命名，按宿主文档导入；普通对话可上传 `SKILL.md` 与当前任务所需参考文件。详见 QUICKSTART。
 2. 输入：使用颜良文丑，直接开始我的项目。也可以选择五问定锚或授权读取你的创作历史。不要把私人文件复制进公开仓库。
-3. 给出一个具体任务：选题、剧本、分镜、成本/排期、粗剪或市场验证。智能体按路由加载，提供实际交付。
+3. 给出一个具体任务：选题、剧本、分镜、成本/排期、粗剪或市场验证。单项任务直接交付；整片开发、跨角色协作或持续生产才进入制片工作流，按路由分层加载。
 
 详见 [快速上手](QUICKSTART.md)、[兼容说明](COMPATIBILITY.md)、[完整示例](examples/community-kitchen.md)。
 
@@ -26,7 +26,7 @@ IP开发｜AI原生编剧｜导演与影像实验｜制片与资源管理｜剪�
 本项目是知识型 Skill，不是已部署的多智能体云服务。不会自动读取本机、账号或聊天；必须有明确授权与真实工具。私人画像、历史、项目和数据留在用户控制的位置（建议仓库外）。公开版不含发起人的未发布IP与个人决策记录。没有付费、发布、跨模型调用或后台调度能力时，只提供计划或交接文本。
 
 ## 验证与贡献
-[验收场景](tests/acceptance.md) 和 [对照测试协议](benchmarks/README.md) 可用于验证；目前仅静态检查，不宣称跨模型效果已证实。欢迎贡献通用方法、合成案例与复现记录，见 [贡献指南](CONTRIBUTING.md)。
+[验收场景](tests/acceptance.md) 和 [对照测试协议](benchmarks/README.md) 可用于验证；本版提供工程静态验证与验收场景；宿主安装和跨模型效果仍待实际验证。欢迎贡献通用方法、合成案例与复现记录，见 [贡献指南](CONTRIBUTING.md)。
 
 ## 关于发起人
 
@@ -40,4 +40,4 @@ IP开发｜AI原生编剧｜导演与影像实验｜制片与资源管理｜剪�
 ## 许可与品牌
 [MIT License](LICENSE)。欢迎在案例或教程中自愿注明“使用颜良文丑 AI Native Producer OS”，详见 [品牌说明](BRAND.md) 和 [自愿分享署名](templates/share-credit.md)。不强制在作品或每次回复中添加广告、署名或水印。
 
-版本记录：[CHANGELOG](CHANGELOG.md)。仓库链接和真实社交账号待发布时确认；本包不包含虚构地址。
+版本记录：[CHANGELOG](CHANGELOG.md)。[正式仓库](https://github.com/jackiedong1984-bit/ai-native-producer-os)。
