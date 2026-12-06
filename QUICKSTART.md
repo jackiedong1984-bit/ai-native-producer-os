@@ -1,5 +1,7 @@
 # 快速上手｜颜良文丑
-安装：支持 Agent Skills 的宿主按其文档导入整个 `yanliangwenchou` 目录，保留路径；普通聊天则提供 SKILL.md 和相应参考文件。无工具的对话不会自动读取目录。
+安装：仓库名为 `ai-native-producer-os`，Skill 名为 `yanliangwenchou`。下载/克隆后，在原生 Skill 宿主的安装位置保留或重命名整个目录为 `yanliangwenchou`，按宿主文档导入；普通聊天则提供 SKILL.md 与必要参考。无工具的对话不会自动读取目录。
+
+验证（可选，Python 3）：先执行 `python -m pip install -r requirements-dev.txt`，仓库开发检查使用 `python scripts/validate.py --mode repo`；安装目录检查使用 `python scripts/validate.py --mode install`（目录名必须与 Skill 名一致）。
 ## 第一次说一句话即可
 - “使用颜良文丑，直接帮我写一段两分钟短片。”
 - “用五问定锚法建立我的创作画像，已经知道的别重复问。”
@@ -11,3 +13,6 @@
 - “停止这项计划，给我接管清单。”
 ## 保存画像
 在你控制的私有目录复制 templates/user-profile.md，经确认后保存；若宿主不能写文件，请复制其输出。默认不共享。公开仓库不要放真实项目、聊天记录、API密钥、素材和预算数据。
+
+## 选择最轻的充分模式
+单句改写、单场戏、单镜分析直接交付，不必建项目状态或走完整阶段门；整片、多阶段、预算和协作任务进入项目治理。按需只读最相关入口和必要专项，默认追加1—2个；有关键风险才追加。普通聊天无真实隔离评审工具时，只做R1自检；需要独立评审时用 [盲审包](templates/blind-review.md) 交接。
