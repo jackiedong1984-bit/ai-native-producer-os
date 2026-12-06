@@ -1,3 +1,5 @@
+![Yanliangwenchou Jackie | AI Native Producer OS](assets/banner.jpg)
+
 # Yanliangwenchou · AI Native Producer OS (颜良文丑)
 **Delegate production. Retain human judgment.**
 Community v1.2.0 · MIT · [中文](README.md)

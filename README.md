@@ -1,3 +1,5 @@
+![颜良文丑 Jackie｜AI Native Producer OS](assets/banner.jpg)
+
 # 颜良文丑｜AI Native Producer OS
 **让AI承担生产，让人类掌握判断。**
 
