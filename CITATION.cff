@@ -3,5 +3,6 @@ message: "If you use this project, optional citation is appreciated."
 title: "颜良文丑 | AI Native Producer OS"
 authors:
   - name: "颜良文丑 (Yanliangwenchou)"
-version: 1.2.0
+version: 1.2.1
 license: MIT
+repository-code: "https://github.com/jackiedong1984-bit/ai-native-producer-os"
